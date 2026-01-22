@@ -1,0 +1,45 @@
+{
+  "content": [
+    {
+      "id": 1,
+      "imdbID": "tt2975590",
+      "title": "Batman v Superman: Dawn of Justice",
+      "year": "2016",
+      "type": "movie",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZTJkYjdmYjYtOGMyNC00ZGU1LThkY2ItYTc1OTVlMmE2YWY1XkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+      "id": 2,
+      "imdbID": "tt2975590",
+      "title": "Batman v Superman: Dawn of Justice",
+      "year": "2016",
+      "type": "movie",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZTJkYjdmYjYtOGMyNC00ZGU1LThkY2ItYTc1OTVlMmE2YWY1XkEyXkFqcGc@._V1_SX300.jpg"
+    }
+  ],
+  "pageable": {
+    "sort": {
+      "sorted": false,
+      "empty": true,
+      "unsorted": true
+    },
+    "pageNumber": 0,
+    "pageSize": 2,
+    "offset": 0,
+    "paged": true,
+    "unpaged": false
+  },
+  "last": false,
+  "totalPages": 2,
+  "totalElements": 4,
+  "size": 2,
+  "number": 0,
+  "sort": {
+    "sorted": false,
+    "empty": true,
+    "unsorted": true
+  },
+  "first": true,
+  "numberOfElements": 2,
+  "empty": false
+}

@@ -1,0 +1,209 @@
+GET http://localhost:8080/api/movies-lazy/?page=0&size=2
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T120230.200.json
+
+###
+
+GET http://localhost:8080/api/movies
+Content-Type: application/json
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 90
+
+{
+  "id": 0,
+  "imdbID": "",
+  "title": "",
+  "year": "",
+  "type": "",
+  "imageUrl": ""
+}
+
+<> 2026-01-22T120211.200.json
+
+###
+
+GET http://localhost:8080/api/movies/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T113509.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=0&size=2
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T112530.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=0
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T112517.200.json
+
+###
+
+GET http://localhost:8080/api/movies
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T110405.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=0
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105607.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=99
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105550.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105510.200.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105457.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105452.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy?page=0
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105427.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy?page=0
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105413.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy?page=0
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105404.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy?page=0page=67
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105345.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy?page=1page=93
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105335.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/1page=69
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105309.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/page=1page=54
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105254.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/page=0page=9
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105240.404.json
+
+###
+
+GET http://localhost:8080/api/movies-lazy/?page=17
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T105205.200.json
+
+###
+
+GET http://localhost:8080/api/movies
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T104708.200.json
+
+###
+
+GET http://localhost:8080/api/movies
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.3.1.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-01-22T104706.200.json
+
+###
+

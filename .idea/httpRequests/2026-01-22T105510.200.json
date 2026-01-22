@@ -1,0 +1,45 @@
+{
+  "content": [
+    {
+      "id": 3,
+      "imdbID": "tt0096895",
+      "title": "Batman",
+      "year": "1989",
+      "type": "movie",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BYzZmZWViM2EtNzhlMi00NzBlLWE0MWEtZDFjMjk3YjIyNTBhXkEyXkFqcGc@._V1_SX300.jpg"
+    },
+    {
+      "id": 4,
+      "imdbID": "tt0118688",
+      "title": "Batman & Robin",
+      "year": "1997",
+      "type": "movie",
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BYzU3ZjE3M2UtM2E4Ni00MDI5LTkyZGUtOTFkMGIyYjNjZGU3XkEyXkFqcGc@._V1_SX300.jpg"
+    }
+  ],
+  "pageable": {
+    "sort": {
+      "sorted": false,
+      "empty": true,
+      "unsorted": true
+    },
+    "pageNumber": 1,
+    "pageSize": 2,
+    "offset": 2,
+    "paged": true,
+    "unpaged": false
+  },
+  "last": true,
+  "totalPages": 2,
+  "totalElements": 4,
+  "first": false,
+  "size": 2,
+  "number": 1,
+  "sort": {
+    "sorted": false,
+    "empty": true,
+    "unsorted": true
+  },
+  "numberOfElements": 2,
+  "empty": false
+}
